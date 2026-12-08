@@ -1,6 +1,10 @@
 {
   "reports": [
     {
+      "end": "2026-12-06",
+      "url": "/data/reports/2026-12-06.json"
+    },
+    {
       "end": "2026-11-29",
       "url": "/data/reports/2026-11-29.json"
     },
